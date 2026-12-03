@@ -24,8 +24,8 @@ class LighthouseAi < Formula
 
   desc "LightHouse from the command line: agents, runs, spend and connectors"
   homepage "https://docs.atlanticagenticlabs.com/cli/"
-  url "https://files.pythonhosted.org/packages/15/43/a59cdba49ce81ef09db48cbe58807a53979fa25251d90249600d9e2f922e/lighthouse_cli-0.43.0.tar.gz"
-  sha256 "d5caba9d9d90fce6ab136c1ce454149d9eb9be60dc9d7941e201bc0d0e9b1f14"
+  url "https://files.pythonhosted.org/packages/c7/94/a91e64f1b1882091c75659ee37556f4f1ad20298da7ad158f9fbc38722e1/lighthouse_cli-0.43.1.tar.gz"
+  sha256 "61b829e9bfabdf0fd707376e00d035b3c559c4490e987739ff4e15602af0221b"
   license "Apache-2.0"
   head "https://gitlab.com/atlantic-agentic-labs/engine/lighthouse.git", branch: "main"
 

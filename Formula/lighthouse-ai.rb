@@ -24,8 +24,8 @@ class LighthouseAi < Formula
 
   desc "LightHouse from the command line: agents, runs, spend and connectors"
   homepage "https://docs.atlanticagenticlabs.com/cli/"
-  url "https://files.pythonhosted.org/packages/98/57/4cd8d9ff12d1a44693f34e01e9859cb4f063aa0194af8075582466a38519/lighthouse_cli-0.48.0.tar.gz"
-  sha256 "f105864c69ea8562679a2e362c3f2225dfe9fb92bfbd628a7d38513bbef18e28"
+  url "https://files.pythonhosted.org/packages/ad/bd/d24f5f7ffbe5fec24dc3e76508949811ed52d1f4482f22ca63da50d54adf/lighthouse_cli-0.49.0.tar.gz"
+  sha256 "2ec4f86b70b7bba63b215d9780789d11d86311a58d4c631f42b2eda31862f799"
   license "Apache-2.0"
   head "https://gitlab.com/atlantic-agentic-labs/engine/lighthouse.git", branch: "main"
 
@@ -75,8 +75,8 @@ class LighthouseAi < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "jaraco.classes" do

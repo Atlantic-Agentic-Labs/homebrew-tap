@@ -24,8 +24,8 @@ class LighthouseAi < Formula
 
   desc "LightHouse from the command line: agents, runs, spend and connectors"
   homepage "https://docs.atlanticagenticlabs.com/cli/"
-  url "https://files.pythonhosted.org/packages/51/e1/293003129213079000a2711a95337e1359775809bb19a34c66bfc3a8705c/lighthouse_cli-0.59.16.tar.gz"
-  sha256 "c3a2997bb533d78d9deaac5a8f49d82aa114c35cf90e09dacac236dafa36c984"
+  url "https://files.pythonhosted.org/packages/0c/90/4975e5c6beb48918a9f57f3ce9cd19644d4f0f5f7c625d9e7f90d03354eb/lighthouse_cli-0.59.17.tar.gz"
+  sha256 "c6c6f8d649fe26c8f6792c591ea5facffa9427ec93398f08e7614b2dee9056db"
   license "Apache-2.0"
   head "https://gitlab.com/atlantic-agentic-labs/engine/lighthouse.git", branch: "main"
 
@@ -40,8 +40,8 @@ class LighthouseAi < Formula
   # PyPI's own source distributions and digests. Left empty here.
   # -- resources (installers/formula.py) --
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "certifi" do
